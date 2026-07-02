@@ -12,7 +12,7 @@ export const photos = [
   },
   {
     id: 2,
-    image: 'https://images.unsplash.com/photo-1518199266791-5375a57590ae?w=600&h=600&fit=crop',
+    image: '/images/cine.png',
     caption: 'Salida al cine',
     text: 'La pase muy bien contigo, hablando y viendo la pelicula, te veías muy hermosa',
     rotation: 3,
