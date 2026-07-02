@@ -1,0 +1,25 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(120, 80, 50, 0.25), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(80, 50, 30, 0.15), transparent),
+    linear-gradient(165deg, #121010 0%, #0a0908 45%, #141110 100%);
+  color: #f5efe6;
+}
+
+#root {
+  min-height: 100vh;
+}
